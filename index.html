@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#efece7">
+<title>户型精装 · 日式原木 — 三维交互展示</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%232a2723%22/%3E%3Cpath d=%22M8 15 16 9l8 6v9H8z%22 fill=%22none%22 stroke=%22%23d6b078%22 stroke-width=%222%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body class="mode-aerial">
+<canvas id="scene"></canvas>
+<div id="ui"></div>
+<div id="loading">
+  <div class="ld">
+    <div class="ld-title">户型精装<span class="dot">·</span>日式原木</div>
+    <div class="ld-sub">INTERIOR SHOWCASE</div>
+    <div class="ld-track"><i id="loadbar"></i></div>
+    <div class="ld-meta"><span id="loadmsg">正在载入模型与材质</span><span id="loadpct">0%</span></div>
+  </div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
